@@ -48,3 +48,6 @@ JohnEhrlinger-Biosketch-NIH-2026.tex
 JohnEhrlinger-Biosketch-NIH.docx
 __pycache__/
 *.pyc
+
+/.quarto/
+**/*.quarto_ipynb
