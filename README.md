@@ -93,11 +93,11 @@ To link from your main `ehrlinger.github.io` page, add:
 
 ## Keeping formats in sync
 
-The `.md` and `.tex` files mirror each other. When updating one, update the other:
+The CV is `JohnEhrlinger-CV.qmd`. Its publication sections are filled from the named bibliographies in its YAML header (`nocite: '@*'`), so a `.bib` edit is the whole update:
 
-- **Professional Experience** — update both `.tex` and `.md`
-- **Publications** — primary source is `cv-primary.bib`; update `\nocite` in `.tex` and the Publications section of `.md`
-- **In Preparation / In Revision** — update `inprep.bib` / `submitted.bib` and mirror in `.md`
+- **Professional Experience**: edit `JohnEhrlinger-CV.qmd`
+- **Publications**: `cv-primary.bib`
+- **In Revision / Submitted**: `submitted.bib`. **In Preparation**: `inprep.bib`
 - **NIH Biosketch** — maintained in both `.md` and `.tex`; Personal Statement should be tailored per grant before submission
 
 ## Notes
