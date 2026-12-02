@@ -5,7 +5,10 @@ date: last-modified
 date-format: "MMMM YYYY"
 
 filters:
-  - bold-author.lua
+  # post-render: run after the multibib filter has filled the #refs-* divs;
+  # at the default stage the divs are still empty and nothing gets bolded.
+  - path: bold-author.lua
+    at: post-render
   - strip-rawlatex.lua
   - strip-sync-markers.lua
 
