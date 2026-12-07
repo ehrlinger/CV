@@ -161,11 +161,12 @@ Surgery*. In press. <https://doi.org/10.1016/j.jtcvs.2026.09.014>
 
 <div id="ref-Barron2026Achalasia" class="csl-entry">
 
-Barron, J. O., Jain, N., Conner, A., Toth, A. J., **Ehrlinger**, J.,
-Lee, S., Ramji, S., Sudarshan, M., Raymond, D. P., Blackstone, E. H.,
+Barron, J. O., Toth, A. J., **Ehrlinger**, J., Ramji, S., Jain, N.,
+Conner, A., Lee, S., Sudarshan, M., Raymond, D. P., Blackstone, E. H.,
 Murthy, S. C., Raja, S. (2026). A morphology-based classification of
 esophageal achalasia: Development and assessment of longitudinal
 outcomes. *JTCVS Open*. In press.
+<https://doi.org/10.1016/j.xjon.2026.102301>
 
 </div>
 
